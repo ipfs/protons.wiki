@@ -1,6 +1,6 @@
 Protons supports some custom options to control how messages are decoded.
 
-## limit
+## limit
 
 The `limit` option allows you to limit the size of decoded maps and repeated fields.
 
